@@ -65,8 +65,10 @@ Northeast:
 - book list.txt
 - README.md
 
-## Video Demonstration
-Presentation link: Coming soon.
+
+## Video Presentation
+
+[Watch my Capstone 3 presentation](./Capstone3_Final_Compressed.mp4)
 
 ## Author
 Ashraf Salimu
